@@ -1,0 +1,44 @@
+body{
+
+}
+.hamburger{
+    position: relative;
+    width: 10px;
+    height: 10px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: large;
+}
+
+
+.line:hover{
+    
+}
+.line,
+.line::before
+.line::after{
+    position: absolute;
+    color: green;
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    transition: all 0.3s ease;
+    content: "";
+    
+
+}
+
+
+.line::before{
+    top: -10px;
+}
+.line::after{
+    top: 10px;
+}
+.hamburger:hover.line::before{
+    transform: rotate(45deg) translateY(-10px);
+    
+}
+.line:hover.line::after{
+    transform: rotate(45deg) translateY(-10px);}
